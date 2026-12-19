@@ -1,6 +1,0 @@
-{
-  "name": "AI Tomato Disease & Smart Agri",
-  "description": "AI-based tomato leaf disease prediction and smart agriculture monitoring system with real-time farm sensor telemetry, leaf diagnostics, trends, and multilingual Kannada/English support.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
